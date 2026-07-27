@@ -1,0 +1,2 @@
+printf '%s\n' /Users/amansharma/Desktop/.../Roi_{4,6,9,12}/RoI_masked_mito/Region_*/frame_*/ | \ # Replace with path directing to the images
+xargs -n 1 -P 4 -I {} sh -c 'sleep 0.5; ./MitoGraph -xy 0.11 -z 0.3 -analyze -path "$1"' _ {} # This will run once the on the command line you have cd to the Mitograph folder
